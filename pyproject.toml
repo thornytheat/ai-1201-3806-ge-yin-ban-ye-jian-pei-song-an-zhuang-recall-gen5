@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quietinstall"
+version = "1.0.0"
+requires-python = ">=3.12"
+description = "隔音板夜间配送安装召回"
+
+[project.scripts]
+quietinstall = "quietinstall.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

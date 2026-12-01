@@ -1,0 +1,26 @@
+{
+  "publication": "crew-stop-notice",
+  "expected_cursor": 1,
+  "changes": [
+    {
+      "id": "pause-crew-001",
+      "kind": "block",
+      "op": "put",
+      "body": {
+        "scope": "orchard-court",
+        "target": "crew-001",
+        "valid_from": "2030-06-05T14:00:00Z"
+      }
+    },
+    {
+      "id": "crew-incomplete",
+      "kind": "crew",
+      "op": "put",
+      "body": {
+        "scope": "orchard-court",
+        "label": "",
+        "attributes": {}
+      }
+    }
+  ]
+}

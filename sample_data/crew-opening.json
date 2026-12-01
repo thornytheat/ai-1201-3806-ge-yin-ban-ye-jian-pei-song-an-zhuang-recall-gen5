@@ -1,0 +1,167 @@
+{
+  "publication": "crew-opening-sheet",
+  "expected_cursor": 0,
+  "changes": [
+    {
+      "id": "crew-001",
+      "kind": "crew",
+      "op": "put",
+      "body": {
+        "label": "Orchard acoustic felt fitting crew",
+        "text": "Acoustic wall panels and acoustic felt tool benches",
+        "scope": "orchard-court",
+        "attributes": {
+          "materials": [
+            "felt",
+            "cork"
+          ],
+          "crate_mm": 1290,
+          "permit_until": "2030-06-07T09:00:00Z",
+          "quiet_approved": true,
+          "setup_minutes": 36,
+          "easting": 5.3,
+          "northing": 4.1,
+          "projects": [
+            "orchard-court"
+          ]
+        },
+        "terms": [
+          "acoustic"
+        ]
+      }
+    },
+    {
+      "id": "crew-004",
+      "kind": "crew",
+      "op": "put",
+      "body": {
+        "label": "Orchard acoustic felt fitting crew / exception",
+        "text": "Acoustic wall panels and acoustic felt tool benches",
+        "scope": "orchard-court",
+        "attributes": {
+          "materials": [
+            "felt",
+            "cork"
+          ],
+          "crate_mm": 1290,
+          "permit_until": "2030-06-07T09:00:00Z",
+          "quiet_approved": false,
+          "setup_minutes": 36,
+          "easting": 5.3,
+          "northing": 4.1,
+          "projects": [
+            "orchard-court"
+          ]
+        },
+        "terms": [
+          "acoustic"
+        ]
+      }
+    },
+    {
+      "id": "crew-010",
+      "kind": "crew",
+      "op": "put",
+      "body": {
+        "label": "Orchard acoustic felt fitting crew / affiliate only",
+        "text": "Acoustic wall panels and acoustic felt tool benches",
+        "scope": "orchard-court",
+        "attributes": {
+          "materials": [
+            "felt",
+            "cork"
+          ],
+          "crate_mm": 1290,
+          "permit_until": "2030-06-07T09:00:00Z",
+          "quiet_approved": true,
+          "setup_minutes": 36,
+          "easting": 5.3,
+          "northing": 4.1,
+          "projects": [
+            "orchard-court"
+          ]
+        },
+        "groups": [
+          "regional-supervisor"
+        ]
+      }
+    },
+    {
+      "id": "crew-018",
+      "kind": "crew",
+      "op": "put",
+      "body": {
+        "label": "Orchard acoustic felt fitting crew / next schedule",
+        "text": "Acoustic wall panels and acoustic felt tool benches",
+        "scope": "orchard-court",
+        "attributes": {
+          "materials": [
+            "felt",
+            "cork"
+          ],
+          "crate_mm": 1290,
+          "permit_until": "2030-06-07T09:00:00Z",
+          "quiet_approved": true,
+          "setup_minutes": 36,
+          "easting": 5.3,
+          "northing": 4.1,
+          "projects": [
+            "orchard-court"
+          ]
+        },
+        "valid_from": "2030-06-07T09:00:00Z"
+      }
+    },
+    {
+      "id": "crew-025",
+      "kind": "crew",
+      "op": "put",
+      "body": {
+        "label": "Orchard acoustic felt fitting crew / previous schedule",
+        "text": "Acoustic wall panels and acoustic felt tool benches",
+        "scope": "orchard-court",
+        "attributes": {
+          "materials": [
+            "felt",
+            "cork"
+          ],
+          "crate_mm": 1290,
+          "permit_until": "2030-06-07T09:00:00Z",
+          "quiet_approved": true,
+          "setup_minutes": 36,
+          "easting": 5.3,
+          "northing": 4.1,
+          "projects": [
+            "orchard-court"
+          ]
+        },
+        "valid_until": "2030-06-05T13:58:00Z"
+      }
+    },
+    {
+      "id": "crew-031",
+      "kind": "crew",
+      "op": "put",
+      "body": {
+        "label": "Orchard acoustic felt fitting crew / neighboring region",
+        "text": "Acoustic wall panels and acoustic felt tool benches",
+        "scope": "separate-branch",
+        "attributes": {
+          "materials": [
+            "felt",
+            "cork"
+          ],
+          "crate_mm": 1290,
+          "permit_until": "2030-06-07T09:00:00Z",
+          "quiet_approved": true,
+          "setup_minutes": 36,
+          "easting": 5.3,
+          "northing": 4.1,
+          "projects": [
+            "orchard-court"
+          ]
+        }
+      }
+    }
+  ]
+}

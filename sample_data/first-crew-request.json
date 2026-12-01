@@ -1,0 +1,19 @@
+{
+  "text": "acoustic",
+  "subject": "preview-operator",
+  "estate": "orchard-court",
+  "at": "2030-06-05T14:00:00Z",
+  "facts": {
+    "material": "felt",
+    "panel_mm": 1180,
+    "lift_clearance_mm": 1450,
+    "start_at": "2030-06-05T14:20:00Z",
+    "finish_at": "2030-06-05T15:45:00Z",
+    "noise_authorized": true,
+    "easting": 4.0,
+    "northing": 1.0,
+    "max_drive": 6
+  },
+  "limit": 3,
+  "request_id": "desk-preview"
+}
