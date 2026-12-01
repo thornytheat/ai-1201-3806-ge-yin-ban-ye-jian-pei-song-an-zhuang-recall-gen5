@@ -1,0 +1,100 @@
+{
+  "publication": "crew-night-desk-extension",
+  "expected_cursor": 1,
+  "changes": [
+    {
+      "id": "crew-002",
+      "kind": "crew",
+      "op": "put",
+      "body": {
+        "label": "Orchard special rockwool veteran crew",
+        "text": "Special rockwool acoustic panel night fitting crew",
+        "scope": "orchard-court",
+        "attributes": {
+          "materials": ["felt", "cork", "rockwool"],
+          "crate_mm": 1320,
+          "permit_until": "2030-06-07T09:00:00Z",
+          "quiet_approved": true,
+          "setup_minutes": 40,
+          "easting": 4.6,
+          "northing": 1.8,
+          "projects": ["orchard-court"],
+          "veteran": true,
+          "property_handover_ready": true,
+          "special_panel": true
+        },
+        "terms": ["acoustic", "rockwool"]
+      }
+    },
+    {
+      "id": "crew-003",
+      "kind": "crew",
+      "op": "put",
+      "body": {
+        "label": "Orchard standard felt veteran crew",
+        "text": "Acoustic felt wall panel fitting crew",
+        "scope": "orchard-court",
+        "attributes": {
+          "materials": ["felt", "cork"],
+          "crate_mm": 1300,
+          "permit_until": "2030-06-07T09:00:00Z",
+          "quiet_approved": true,
+          "setup_minutes": 38,
+          "easting": 4.2,
+          "northing": 1.4,
+          "projects": ["orchard-court"],
+          "veteran": true,
+          "property_handover_ready": false
+        },
+        "terms": ["acoustic", "felt"]
+      }
+    },
+    {
+      "id": "crew-005",
+      "kind": "crew",
+      "op": "put",
+      "body": {
+        "label": "Orchard rockwool specialist relief crew",
+        "text": "Special rockwool acoustic panel relief fitting crew",
+        "scope": "orchard-court",
+        "attributes": {
+          "materials": ["rockwool", "felt"],
+          "crate_mm": 1340,
+          "permit_until": "2030-06-07T09:00:00Z",
+          "quiet_approved": true,
+          "setup_minutes": 45,
+          "easting": 5.8,
+          "northing": 2.6,
+          "projects": ["orchard-court"],
+          "veteran": false,
+          "property_handover_ready": true,
+          "special_panel": true
+        },
+        "terms": ["acoustic", "rockwool"]
+      }
+    },
+    {
+      "id": "crew-006",
+      "kind": "crew",
+      "op": "put",
+      "body": {
+        "label": "Orchard standard felt generalist crew",
+        "text": "Acoustic felt wall panel general fitting crew",
+        "scope": "orchard-court",
+        "attributes": {
+          "materials": ["felt", "cork"],
+          "crate_mm": 1280,
+          "permit_until": "2030-06-07T09:00:00Z",
+          "quiet_approved": true,
+          "setup_minutes": 42,
+          "easting": 3.6,
+          "northing": 0.8,
+          "projects": ["orchard-court"],
+          "veteran": false,
+          "property_handover_ready": false
+        },
+        "terms": ["acoustic", "felt"]
+      }
+    }
+  ]
+}

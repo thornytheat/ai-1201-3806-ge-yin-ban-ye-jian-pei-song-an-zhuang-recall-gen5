@@ -1,0 +1,80 @@
+{
+  "roster_id": "orchard-night-2030-06-05",
+  "estate": "orchard-court",
+  "subject": "preview-operator",
+  "at": "2030-06-05T14:00:00Z",
+  "jobs": [
+    {
+      "id": "job-standard-a",
+      "label": "普通单 A：3 栋毛毡板",
+      "urgency": "normal",
+      "panel_kind": "standard",
+      "text": "felt acoustic",
+      "facts": {
+        "material": "felt",
+        "panel_mm": 1180,
+        "lift_clearance_mm": 1450,
+        "start_at": "2030-06-05T14:20:00Z",
+        "finish_at": "2030-06-05T15:45:00Z",
+        "noise_authorized": true,
+        "easting": 4.0,
+        "northing": 1.0,
+        "max_drive": 6
+      }
+    },
+    {
+      "id": "job-standard-b",
+      "label": "普通单 B：7 栋毛毡板（与 A 同时段）",
+      "urgency": "normal",
+      "panel_kind": "standard",
+      "text": "felt acoustic",
+      "facts": {
+        "material": "felt",
+        "panel_mm": 1160,
+        "lift_clearance_mm": 1420,
+        "start_at": "2030-06-05T14:30:00Z",
+        "finish_at": "2030-06-05T16:00:00Z",
+        "noise_authorized": true,
+        "easting": 4.4,
+        "northing": 1.2,
+        "max_drive": 6
+      }
+    },
+    {
+      "id": "job-rush-rockwool",
+      "label": "特殊板材急单：岩棉大板",
+      "urgency": "urgent",
+      "panel_kind": "special",
+      "text": "rockwool acoustic",
+      "facts": {
+        "material": "rockwool",
+        "panel_mm": 1240,
+        "lift_clearance_mm": 1500,
+        "start_at": "2030-06-05T15:00:00Z",
+        "finish_at": "2030-06-05T16:30:00Z",
+        "noise_authorized": true,
+        "easting": 4.8,
+        "northing": 1.6,
+        "max_drive": 6
+      }
+    },
+    {
+      "id": "job-rush-felt",
+      "label": "普通材质急单：毛毡补装",
+      "urgency": "urgent",
+      "panel_kind": "standard",
+      "text": "felt acoustic",
+      "facts": {
+        "material": "felt",
+        "panel_mm": 1100,
+        "lift_clearance_mm": 1400,
+        "start_at": "2030-06-05T16:15:00Z",
+        "finish_at": "2030-06-05T17:30:00Z",
+        "noise_authorized": true,
+        "easting": 3.8,
+        "northing": 0.6,
+        "max_drive": 6
+      }
+    }
+  ]
+}

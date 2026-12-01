@@ -103,6 +103,20 @@ def create_app(database=None):
                 desk: Desk = Depends(get_desk)):
         return desk.handover(identity, scope, data, principal)
 
+    @api.post('/duty-roster')
+    def duty_roster(data: dict, auth: Principal = Depends(operator), desk: Desk = Depends(get_desk)):
+        return desk.roster(data, auth)
+
+    @api.get('/duty-roster/{roster_id}')
+    def duty_roster_receipt(roster_id: str, scope: str, auth: Principal = Depends(operator),
+                            desk: Desk = Depends(get_desk)):
+        return desk.roster_receipt(roster_id, scope, auth)
+
+    @api.post('/duty-roster/{roster_id}/accept')
+    def duty_roster_accept(roster_id: str, scope: str, data: dict,
+                           auth: Principal = Depends(operator), desk: Desk = Depends(get_desk)):
+        return desk.roster_signoff(roster_id, scope, data, auth)
+
     instance.include_router(api)
     return instance
 

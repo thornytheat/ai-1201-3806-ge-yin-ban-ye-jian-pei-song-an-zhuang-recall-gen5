@@ -59,6 +59,24 @@ def arguments():
     accept.add_argument('--scope', required=True)
     accept.add_argument('--subject', required=True)
     accept.add_argument('--groups', default='')
+
+    roster = sub.add_parser('roster', help='同晚多工单排班建议')
+    roster.add_argument('--from', dest='input', required=True)
+    roster.add_argument('--groups', default='', help='本地操作者声明经过核验的用户组')
+    roster.add_argument('--subject')
+    roster_view = sub.add_parser('roster-receipt', help='读取同晚排班单')
+    roster_view.add_argument('--roster', required=True)
+    roster_view.add_argument('--scope', required=True)
+    roster_view.add_argument('--subject', required=True)
+    roster_view.add_argument('--groups', default='')
+    roster_accept = sub.add_parser('accept-roster', help='同晚排班单工单签收')
+    roster_accept.add_argument('--roster', required=True)
+    roster_accept.add_argument('--job', required=True)
+    roster_accept.add_argument('--choice', required=True)
+    roster_accept.add_argument('--scope', required=True)
+    roster_accept.add_argument('--subject', required=True)
+    roster_accept.add_argument('--groups', default='')
+    roster_accept.add_argument('--at', help='值班回放业务时点（含时区偏移）')
     return parser
 
 
@@ -90,6 +108,19 @@ def execute(args):
 
     if op == 'accept-fit':
         return desk.handover(args.ticket, args.scope, {'choice':args.choice}, subject_for(args))
+
+    if op == 'roster':
+        raw = document(args.input)
+        if not isinstance(raw, dict):
+            raise InputProblem('expected_object', 'roster')
+        return desk.roster(raw, subject_for(args, raw))
+    if op == 'roster-receipt':
+        return desk.roster_receipt(args.roster, args.scope, subject_for(args))
+    if op == 'accept-roster':
+        body = {'job_id': args.job, 'choice': args.choice}
+        if args.at:
+            body['at'] = args.at
+        return desk.roster_signoff(args.roster, args.scope, body, subject_for(args))
     raise ValueError(f'unknown operation {op}')
 
 

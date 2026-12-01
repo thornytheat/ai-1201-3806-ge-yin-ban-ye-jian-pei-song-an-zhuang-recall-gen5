@@ -50,3 +50,16 @@ def request_args(payload):
 def snapshot(desk, request_args):
     with desk.editions.connection() as con:
         return desk.editions.view(con, request_args.at, request_args.scope)
+
+
+@pytest.fixture
+def night_desk(tmp_path, opening):
+    live = Desk(tmp_path / 'night.sqlite')
+    live.publish(deepcopy(opening))
+    live.publish(json.loads((DATA / 'crew-night-desk.json').read_text(encoding='utf-8')))
+    return live
+
+
+@pytest.fixture
+def roster_payload():
+    return json.loads((DATA / 'night-roster-request.json').read_text(encoding='utf-8'))
